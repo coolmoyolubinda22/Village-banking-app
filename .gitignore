@@ -1,0 +1,38 @@
+# Gradle files
+.gradle/
+build/
+
+# Kotlin
+.kotlin/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Local configuration
+local.properties
+
+# Secrets and Signing
+# Note: google-services.json is excluded for security in public repos.
+# You will need to provide your own for the app to run.
+google-services.json
+*.jks
+*.p12
+*.keystore
+signing.properties
+
+# Captures and logs
+captures/
+*.log
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
