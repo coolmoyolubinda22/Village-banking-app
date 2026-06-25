@@ -45,17 +45,18 @@
                     android:padding="24dp">
 
                     <com.google.android.material.textfield.TextInputLayout
-                        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                        style="@style/Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:layout_marginBottom="16dp"
-                        android:hint="Loan ID"
-                        app:startIconDrawable="@android:drawable/ic_menu_agenda">
+                        android:hint="Select Member"
+                        app:startIconDrawable="@android:drawable/ic_menu_myplaces">
 
-                        <com.google.android.material.textfield.TextInputEditText
-                            android:id="@+id/repaymentLoanIdEditText"
+                        <AutoCompleteTextView
+                            android:id="@+id/memberAutoComplete"
                             android:layout_width="match_parent"
-                            android:layout_height="wrap_content" />
+                            android:layout_height="wrap_content"
+                            android:inputType="none" />
                     </com.google.android.material.textfield.TextInputLayout>
 
                     <com.google.android.material.textfield.TextInputLayout
@@ -63,11 +64,11 @@
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:layout_marginBottom="16dp"
-                        android:hint="Member ID"
-                        app:startIconDrawable="@android:drawable/ic_menu_myplaces">
+                        android:hint="Loan ID (Manual for now)"
+                        app:startIconDrawable="@android:drawable/ic_menu_agenda">
 
                         <com.google.android.material.textfield.TextInputEditText
-                            android:id="@+id/repaymentMemberIdEditText"
+                            android:id="@+id/repaymentLoanIdEditText"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content" />
                     </com.google.android.material.textfield.TextInputLayout>
